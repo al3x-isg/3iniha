@@ -24,8 +24,8 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
-        type: 4,               // Custom
+        state: "AL3X WAS HERE",     // this is what people actually see
+        type: 1,               // Custom
       },
     ],
   },
@@ -161,11 +161,11 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "DH",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "DH",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "DH",
     },
 
     // Starting balance for new users.
@@ -175,7 +175,7 @@ export const botConfig = {
     baseBankCapacity: 100000,
 
     // Daily reward amount.
-    dailyAmount: 100,
+    dailyAmount: 1000,
 
     // Work command random payout range.
     workMin: 10,
